@@ -4,8 +4,6 @@
 
 Upload a photo, a scan or a PDF. DocuMind reads the vendor, NTN, document number, dates, line items, sales tax and total, checks that the numbers add up, and puts the bill in the payables queue.
 
-**Live:** https://documind.twinstackstudio.com
-
 ![DocuMind home page](./assets/documind-home.png)
 
 ## Results
@@ -59,6 +57,6 @@ The demo company (Ravi Textiles) and its vendors are fictional.
 
 ## Source code
 
-The source code is private. This repository shows what the system does and how well it works. I'm happy to walk through the code and design in an interview.
+The code lives in a private repository. If you are hiring and want to see it, email me and I will walk you through the code on a call.
 
 © 2026 Wasil Nadeem. All rights reserved.
