@@ -1,0 +1,151 @@
+{
+ "trained_at": "2026-10-02 12:32",
+ "device": "cuda",
+ "params": 13369058,
+ "train_docs": {
+  "synthetic_clean": 30000,
+  "synthetic_ocr": 3800,
+  "sroie_real": 626
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.4719,
+   "val_field_acc": 89.83
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0256,
+   "val_field_acc": 94.8
+  },
+  {
+   "epoch": 3,
+   "loss": 0.0103,
+   "val_field_acc": 95.09
+  },
+  {
+   "epoch": 4,
+   "loss": 0.0049,
+   "val_field_acc": 95.45
+  },
+  {
+   "epoch": 5,
+   "loss": 0.0029,
+   "val_field_acc": 95.51
+  },
+  {
+   "epoch": 6,
+   "loss": 0.0022,
+   "val_field_acc": 95.68
+  },
+  {
+   "epoch": 7,
+   "loss": 0.0016,
+   "val_field_acc": 95.74
+  },
+  {
+   "epoch": 8,
+   "loss": 0.0011,
+   "val_field_acc": 95.56
+  },
+  {
+   "epoch": 9,
+   "loss": 0.0007,
+   "val_field_acc": 95.68
+  },
+  {
+   "epoch": 10,
+   "loss": 0.0005,
+   "val_field_acc": 95.8
+  },
+  {
+   "epoch": 11,
+   "loss": 0.0003,
+   "val_field_acc": 95.74
+  },
+  {
+   "epoch": 12,
+   "loss": 0.0002,
+   "val_field_acc": 95.8
+  },
+  {
+   "epoch": 13,
+   "loss": 0.0002,
+   "val_field_acc": 95.8
+  },
+  {
+   "epoch": 14,
+   "loss": 0.0001,
+   "val_field_acc": 95.8
+  }
+ ],
+ "synth_test": {
+  "docs": 600,
+  "fields": {
+   "vendor": 99.17,
+   "vendor_addr": 83.71,
+   "inv_no": 98.83,
+   "date": 97.83,
+   "subtotal": 97.86,
+   "tax": 96.54,
+   "total": 98.0,
+   "vendor_ntn": 99.03,
+   "due_date": 97.52,
+   "customer": 99.07
+  },
+  "field_counts": {
+   "vendor": 600,
+   "vendor_addr": 485,
+   "inv_no": 600,
+   "date": 600,
+   "subtotal": 467,
+   "tax": 549,
+   "total": 600,
+   "vendor_ntn": 412,
+   "due_date": 322,
+   "customer": 428
+  },
+  "doc_type_acc": 99.83,
+  "all_fields_right": 80.5,
+  "field_acc": 96.82,
+  "items_exact": 93.55,
+  "rules_fields": {
+   "vendor": 63.67,
+   "vendor_addr": 62.89,
+   "inv_no": 30.0,
+   "date": 82.5,
+   "subtotal": 0.0,
+   "tax": 23.13,
+   "total": 57.0,
+   "vendor_ntn": 98.54,
+   "due_date": 0.0,
+   "customer": 0.0
+  },
+  "rules_field_acc": 44.18
+ },
+ "sroie_test": {
+  "docs": 361,
+  "fields": {
+   "vendor": 75.35,
+   "vendor_addr": 63.71,
+   "date": 86.7,
+   "total": 83.1
+  },
+  "field_counts": {
+   "vendor": 361,
+   "vendor_addr": 361,
+   "date": 361,
+   "total": 361
+  },
+  "doc_type_acc": 100.0,
+  "all_fields_right": 40.44,
+  "field_acc": 77.22,
+  "rules_fields": {
+   "vendor": 24.93,
+   "vendor_addr": 0.55,
+   "date": 88.09,
+   "total": 63.16
+  },
+  "rules_field_acc": 44.18
+ }
+}
