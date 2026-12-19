@@ -55,8 +55,26 @@ Python · PyTorch · docTR · FastAPI · PostgreSQL · React
 
 The demo company (Ravi Textiles) and its vendors are fictional.
 
-## Source code
+## What's in this repository
 
-The code lives in a private repository. If you are hiring and want to see it, email me and I will walk you through the code on a call.
+The core of the system: the synthetic data generator, page clean-up and OCR, the field extraction model, training and evaluation, and the extraction pipeline.
+
+| File | What it does |
+| --- | --- |
+| `backend/synth.py` | Renders synthetic Pakistani invoices, thermal receipts and utility bills with word-level ground truth |
+| `backend/augment.py` | Makes clean renders look like scans, phone photos and faded thermal paper, keeping the word boxes aligned |
+| `backend/ocr.py` | Finds the page in a photo, flattens and straightens it, then runs OCR (docTR on the GPU, or Tesseract) |
+| `backend/dataset.py` | Builds the training and test sets from ground-truth words, OCR'd augmented pages and SROIE receipts |
+| `backend/model.py` | The field extractor: a small LayoutLM-style transformer trained from scratch (13.4M parameters) |
+| `backend/extract.py` | Turns tagged words into a clean record and checks the maths: totals, GST rate, NTN, dates |
+| `backend/keyvals.py` | Reads printed "Label: value" pairs as a second opinion on layouts the model has never seen |
+| `backend/train.py` | Trains on the GPU and scores on 600 unseen synthetic documents and 361 real SROIE receipts |
+| `backend/eval*.py` | Held-out scoring: end to end from images, per document type, and which fields the label reader may override |
+| `backend/pipeline.py` | The production path: file, clean page, OCR, model, checked record; about a second per page on one CPU thread |
+| `models/metrics.json` | The scores in the results table, as written by `train.py` |
+
+Not in this repo: the web API, the payables and tax register, the React app, the trained weights and the datasets. If you're hiring and want to see the rest, email me (the address is on my profile) and I'll walk you through the whole system on a call.
+
+The code is here to read and review, not to reuse. See [LICENSE](LICENSE).
 
 © 2026 Wasil Nadeem. All rights reserved.
